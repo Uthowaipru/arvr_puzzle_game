@@ -45,6 +45,9 @@ public class GameManager : MonoBehaviour
         isPaused = true;
         pausePanel.SetActive(true);
         Time.timeScale = 0f; // freezes the game
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 
     public void Resume()
@@ -52,6 +55,9 @@ public class GameManager : MonoBehaviour
         isPaused = false;
         pausePanel.SetActive(false);
         Time.timeScale = 1f;
+
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
 
     // ---------- Win condition ----------
@@ -84,6 +90,9 @@ public class GameManager : MonoBehaviour
         hasWon = true;
         if (winPanel != null) winPanel.SetActive(true);
         Time.timeScale = 0f; // freezes the game
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 
     private void Tips()

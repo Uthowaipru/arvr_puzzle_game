@@ -24,6 +24,8 @@ public class MenuButtons : MonoBehaviour
         HookAll(mainMenuButtons, GoToMainMenu);
         HookAll(levelSelectButtons, GoToLevelSelect);
         HookAll(nextLevelButtons, NextLevel);
+
+        
     }
 
     // Connects every button in a list to a method
@@ -40,6 +42,7 @@ public class MenuButtons : MonoBehaviour
     private void Resume()
     {
         GameManager.Instance.Resume();
+
     }
 
     private void Restart()
